@@ -1,0 +1,34 @@
+name: Insight
+description: Claude との会話から得られたインサイトを保存する
+title: "[Insight] "
+labels: ["insight"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: カテゴリ
+      options:
+        - idea
+        - learning
+        - decision
+        - question
+        - action
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: サマリー
+      description: インサイトの概要を1〜2文で
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 詳細
+      description: インサイトの詳細内容
+  - type: input
+    id: tags
+    attributes:
+      label: タグ
+      description: カンマ区切りで入力 (例: claude, ux, product)

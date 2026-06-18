@@ -1,0 +1,13 @@
+{
+  "name": "wellulu-insight",
+  "version": "1.0.0",
+  "description": "Claude との会話からインサイトを GitHub Issues に自動保存する MCP サーバー",
+  "type": "module",
+  "main": "mcp/index.mjs",
+  "scripts": {
+    "start": "node mcp/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
